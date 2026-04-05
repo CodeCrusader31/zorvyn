@@ -1,0 +1,37 @@
+zorvyn/
+├── src/
+│   ├── config/
+│   │   └── db.js
+│   ├── middleware/
+│   │   ├── auth.js
+│   │   ├── authorize.js
+│   │   ├── errorHandler.js
+│   │   └── rateLimiter.js
+│   ├── models/
+│   │   ├── User.js
+│   │   └── FinancialRecord.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── userController.js
+│   │   ├── recordController.js
+│   │   └── dashboardController.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── users.js
+│   │   ├── records.js
+│   │   └── dashboard.js
+│   ├── services/
+│   │   ├── authService.js
+│   │   ├── userService.js
+│   │   ├── recordService.js
+│   │   └── dashboardService.js
+│   ├── validators/
+│   │   ├── authValidator.js
+│   │   ├── userValidator.js
+│   │   └── recordValidator.js
+│   └── app.js
+├── seed.js
+├── package.json
+├── .env
+├── .env.example
+└── README.md
