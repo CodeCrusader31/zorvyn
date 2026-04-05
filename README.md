@@ -185,7 +185,7 @@ All errors follow a consistent structure:
 {
   "success": false,
   "message": "Human-readable error description",
-  "errors": [                          // only present for validation failures
+  "errors": [                        
     { "field": "email", "message": "A valid email is required" }
   ]
 }

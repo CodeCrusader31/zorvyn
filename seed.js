@@ -6,11 +6,11 @@ const User = require('./src/models/User');
 const seed = async () => {
   try {
     await mongoose.connect(process.env.MONGO_URI);
-    console.log('✅ Connected to MongoDB');
+    console.log(' Connected to MongoDB');
 
     const existing = await User.findOne({ email: 'admin@zorvyn.com' });
     if (existing) {
-      console.log('ℹ️  Admin user already exists. Skipping seed.');
+      console.log(' Admin user already exists. Skipping seed.');
       return;
     }
 
@@ -23,15 +23,14 @@ const seed = async () => {
       status: 'active',
     });
 
-    console.log('✅ Default admin created:');
-    // console.log('   Email   : admin@zorvyn.com');
-    // console.log('   Password: Admin@123');
+    console.log(' Default admin created:');
+    
   } catch (err) {
-    console.error('❌ Seed failed:', err.message);
+    console.error(' Seed failed:', err.message);
     process.exit(1);
   } finally {
     await mongoose.disconnect();
-    console.log('🔌 Disconnected from MongoDB');
+    console.log(' Disconnected from MongoDB');
   }
 };
 
