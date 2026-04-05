@@ -35,6 +35,10 @@ A production-quality REST API backend for a finance dashboard system. Built with
 
 ```
 zorvyn/
+├── docs/
+│   └── API.md                    # API 
+├── Postman/
+│   └── Zorvyn Finance API.postman_collection.json
 ├── src/
 │   ├── config/db.js              # Mongoose connection
 │   ├── middleware/
@@ -196,6 +200,6 @@ All errors follow a consistent structure:
 ## Health Check
 
 ```
-GET /health
+GET /
 → 200 { "success": true, "message": "Zorvyn Finance API is running." }
 ```

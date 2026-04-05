@@ -1,15 +1,15 @@
 require('dotenv').config();
 const express = require('express');
 const helmet = require('helmet');
-const connectDB = require('./src/config/db');
-const errorHandler = require('./src/middleware/errorHandler');
-const { globalLimiter } = require('./src/middleware/rateLimiter');
+const connectDB = require('./config/db');
+const errorHandler = require('./middleware/errorHandler');
+const { globalLimiter } = require('./middleware/rateLimiter');
 
 
-const authRoutes = require('./src/routes/auth');
-const userRoutes = require('./src/routes/users');
-const recordRoutes = require('./src/routes/records');
-const dashboardRoutes = require('./src/routes/dashboard');
+const authRoutes = require('./routes/auth');
+const userRoutes = require('./routes/users');
+const recordRoutes = require('./routes/records');
+const dashboardRoutes = require('./routes/dashboard');
 
 const app = express();
 
